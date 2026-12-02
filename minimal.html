@@ -118,7 +118,7 @@ html, body {
   stroke-linecap: round;
   fill: none;
   stroke-dasharray: 314.2;
-  stroke-dashoffset: 56.5;
+  stroke-dashoffset: 53.4;
   filter: drop-shadow(0 0 4px var(--time-glow));
 }
 .ring-work {
@@ -126,7 +126,7 @@ html, body {
   stroke-linecap: round;
   fill: none;
   stroke-dasharray: 238.8;
-  stroke-dashoffset: 90.7;
+  stroke-dashoffset: 88.3;
   filter: drop-shadow(0 0 4px var(--accent-glow));
 }
 .ring-center-txt {
@@ -489,19 +489,19 @@ html, body {
         <div class="stat-item">
           <div class="stat-hdr">
             <span>Work Done</span>
-            <span style="color:var(--accent);font-weight:bold;">62%</span>
+            <span style="color:var(--accent);font-weight:bold;">63%</span>
           </div>
-          <div class="stat-val accent">58 <span style="font-size:12px;color:var(--text-muted);font-weight:normal;">/ 94 problems</span></div>
-          <div class="stat-note">36 problems remaining</div>
+          <div class="stat-val accent">59 <span style="font-size:12px;color:var(--text-muted);font-weight:normal;">/ 94 problems</span></div>
+          <div class="stat-note">35 problems remaining</div>
         </div>
 
         <div class="stat-item">
           <div class="stat-hdr">
             <span>Time Elapsed</span>
-            <span style="color:var(--time-coral);font-weight:bold;">82%</span>
+            <span style="color:var(--time-coral);font-weight:bold;">83%</span>
           </div>
-          <div class="stat-val crit">31 <span style="font-size:12px;color:var(--text-muted);font-weight:normal;">days left</span></div>
-          <div class="stat-note">143 of 174 cycle days passed</div>
+          <div class="stat-val crit">29 <span style="font-size:12px;color:var(--text-muted);font-weight:normal;">days left</span></div>
+          <div class="stat-note">145 of 174 cycle days passed</div>
         </div>
       </div>
     </div>
@@ -534,27 +534,27 @@ html, body {
       <path d="M 35.0 110.0 L 335.0 18.0" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" stroke-dasharray="4,4"/>
 
       <!-- Shaded Deficit Area -->
-      <path d="M 281.6 34.4 L 281.6 53.2 L 35.0 110.0 Z" fill="url(#deficitGrad)"/>
+      <path d="M 285.0 33.3 L 285.0 52.3 L 35.0 110.0 Z" fill="url(#deficitGrad)"/>
 
       <!-- Actual Progress Line -->
-      <path d="M 35.0 110.0 C 75.0 105.0, 251.6 53.2, 281.6 53.2" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
+      <path d="M 35.0 110.0 C 75.0 105.0, 255.0 52.3, 285.0 52.3" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
 
       <!-- Catch-up Slope to Target End (Steep red/coral dotted line) -->
-      <path d="M 281.6 53.2 L 335.0 18.0" fill="none" stroke="var(--time-coral)" stroke-width="2.5" stroke-dasharray="4,3"/>
+      <path d="M 285.0 52.3 L 335.0 18.0" fill="none" stroke="var(--time-coral)" stroke-width="2.5" stroke-dasharray="4,3"/>
 
       <!-- Current Position Marker -->
-      <circle cx="281.6" cy="53.2" r="4.5" fill="var(--accent)" stroke="#07090E" stroke-width="2"/>
-      <circle cx="281.6" cy="53.2" r="8" fill="none" stroke="var(--accent)" stroke-opacity="0.5"/>
+      <circle cx="285.0" cy="52.3" r="4.5" fill="var(--accent)" stroke="#07090E" stroke-width="2"/>
+      <circle cx="285.0" cy="52.3" r="8" fill="none" stroke="var(--accent)" stroke-opacity="0.5"/>
 
       <!-- End Target Goal Marker -->
       <circle cx="335.0" cy="18.0" r="4" fill="var(--time-coral)"/>
 
       <!-- Annotations in SVG -->
       <text x="35.0" y="124.0" font-family="ui-monospace" font-size="9" fill="var(--text-dim)">JUL 10 (0)</text>
-      <text x="281.6" y="43.234042553191486" text-anchor="middle" font-family="ui-monospace" font-size="10" font-weight="bold" fill="var(--accent)">31 TODAY</text>
+      <text x="285.0" y="42.255319148936174" text-anchor="middle" font-family="ui-monospace" font-size="10" font-weight="bold" fill="var(--accent)">31 TODAY</text>
       <text x="335.0" y="124.0" text-anchor="end" font-family="ui-monospace" font-size="9" fill="var(--text-dim)">NOV 30 (94)</text>
 
-      <text x="308.3" y="27.6" text-anchor="middle" font-family="ui-monospace" font-size="9.5" font-weight="bold" fill="var(--time-coral)">3.0/DAY ↗</text>
+      <text x="310.0" y="27.1" text-anchor="middle" font-family="ui-monospace" font-size="9.5" font-weight="bold" fill="var(--time-coral)">3.0/DAY ↗</text>
     </svg>
 
     <div class="chart-caption">
@@ -568,7 +568,7 @@ html, body {
     <div class="mission-left">
       <div class="mission-tag">⚡ TODAY'S TARGET QUOTA</div>
       <div class="mission-target">3 Problems + 3 Reviews</div>
-      <div class="mission-sub">Clears 36 problems & 92 overdue reviews by Nov 30</div>
+      <div class="mission-sub">Clears 35 problems & 114 overdue reviews by Nov 30</div>
     </div>
     <div class="mission-badge">3.0 / D</div>
   </div>
@@ -608,7 +608,7 @@ html, body {
   <div class="card">
     <div class="frontier-hdr">
       <div class="frontier-title">The Remaining Frontier</div>
-      <span style="font-family:var(--mono);font-size:10.5px;color:var(--text-dim);">36 to conquer</span>
+      <span style="font-family:var(--mono);font-size:10.5px;color:var(--text-dim);">35 to conquer</span>
     </div>
     <div class="frontier-grid">
       
@@ -657,15 +657,6 @@ html, body {
             <div class="topic-bar-fill" style="width:83%; background:var(--warn);"></div>
           </div>
         </div>
-        <div class="topic-chip" style="background:rgba(255, 170, 51, 0.08); border-color:rgba(255, 170, 51, 0.25);">
-          <div class="topic-meta">
-            <span class="topic-title">Trees+Greedy</span>
-            <span class="topic-tag" style="color:var(--warn);">1 left</span>
-          </div>
-          <div class="topic-bar-bg">
-            <div class="topic-bar-fill" style="width:89%; background:var(--warn);"></div>
-          </div>
-        </div>
         <div class="topic-chip" style="background:rgba(0, 245, 212, 0.08); border-color:rgba(0, 245, 212, 0.25);">
           <div class="topic-meta">
             <span class="topic-title">Graph</span>
@@ -696,6 +687,15 @@ html, body {
         <div class="topic-chip" style="background:rgba(0, 245, 212, 0.08); border-color:rgba(0, 245, 212, 0.25);">
           <div class="topic-meta">
             <span class="topic-title">Bit Manipulation</span>
+            <span class="topic-tag" style="color:var(--accent);">DONE</span>
+          </div>
+          <div class="topic-bar-bg">
+            <div class="topic-bar-fill" style="width:100%; background:var(--accent);"></div>
+          </div>
+        </div>
+        <div class="topic-chip" style="background:rgba(0, 245, 212, 0.08); border-color:rgba(0, 245, 212, 0.25);">
+          <div class="topic-meta">
+            <span class="topic-title">Trees+Greedy</span>
             <span class="topic-tag" style="color:var(--accent);">DONE</span>
           </div>
           <div class="topic-bar-bg">
